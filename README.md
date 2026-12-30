@@ -3,10 +3,10 @@
 A Streamlit machine-learning app that predicts a mobile phone's broad price category from its technical specifications.
 
 ## Live demo
-Add your Streamlit Community Cloud URL here after deployment.
+https://cellphone-price-range-prediction-wlwtucfpjvdoi9z6fvqser.streamlit.app/
 
 ## GitHub repository
-Add your GitHub repository URL here.
+https://github.com/chshankar-dm/Cellphone-Price-Range-Prediction
 
 ## Project overview
 - **Problem:** 4-class classification of mobile phone price range.
